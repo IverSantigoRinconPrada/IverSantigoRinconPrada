@@ -1,5 +1,19 @@
 # Hi, I'm Iver 👋
 
+## Hire Me / Ready-to-Use Packs
+
+Fixed-price packs on Payhip — instant checkout, PayPal accepted:
+
+| Pack | What you get | Price |
+|---|---|---|
+| **[E-Commerce Price & Stockout Automation Pack](https://payhip.com/b/s83GR)** | ecommerce-sku-intel + price-alert-engine + n8n workflow + quick-start guide | **$49 USD** |
+| **[Excel/CSV Deterministic QA & Executive KPI Suite](https://payhip.com/b/qjfTL)** | sheet-doctor-mcp + sheets-kpi-dashboard + csv-diff-auditor | **$29 USD** |
+| **[Custom Python / Playwright / n8n Automation Setup](https://payhip.com/b/IFOkS)** | One focused task built for you: async delivery in 48 h, 100% by chat or email | **$99 USD** |
+
+Store: [payhip.com/IverSantiagoRinconPrada](https://payhip.com/IverSantiagoRinconPrada) · Questions: [soyangusmacgyver@gmail.com](mailto:soyangusmacgyver@gmail.com)
+
+---
+
 **Python · SQL · Excel automation.** I build deterministic data tools for teams
 that live in spreadsheets, e-commerce catalogs and n8n workflows — without
 asking an LLM to read every row.
