@@ -10,7 +10,7 @@ Fixed-price packs on Payhip — instant checkout, PayPal accepted:
 | **[Excel/CSV Deterministic QA & Executive KPI Suite](https://payhip.com/b/qjfTL)** | sheet-doctor-mcp + sheets-kpi-dashboard + csv-diff-auditor | **$29 USD** |
 | **[Custom Python / Playwright / n8n Automation Setup](https://payhip.com/b/IFOkS)** | One focused task built for you: async delivery in 48 h, 100% by chat or email | **$99 USD** |
 
-Store: [payhip.com/IverSantiagoRinconPrada](https://payhip.com/IverSantiagoRinconPrada) · Questions: [soyangusmacgyver@gmail.com](mailto:soyangusmacgyver@gmail.com)
+Store: [payhip.com/IverSantiagoRinconPrada](https://payhip.com/IverSantiagoRinconPrada) · Questions: [iversantiagorinconprada@gmail.com](mailto:iversantiagorinconprada@gmail.com)
 
 ---
 
@@ -40,7 +40,7 @@ remotely with clients worldwide.
 - **[sql-warehouse-lite](https://github.com/IverSantigoRinconPrada/sql-warehouse-lite)** — single-file SQLite warehouse: raw → staging → star schema, hash-idempotent incremental loads, SQL KPIs, data-quality checks and an Excel report.
 
 Every repository ships an **offline demo**, an **MIT license** and a pytest
-suite. Together they have **186 passing tests** (verified December 2026), and
+suite. Together they have **399 passing tests** (verified December 2026), and
 three of them include **FastMCP servers** ready for Claude, Cursor and other
 MCP clients.
 
@@ -53,6 +53,6 @@ I take on freelance projects around:
 - n8n workflows that need real browser automation or deterministic Python behind them;
 - small SQLite/SQL data warehouses and repeatable ETL.
 
-**Hire me:** [Fiverr](https://www.fiverr.com/iverrincon) · **Email:** soyangusmacgyver@gmail.com
+**Hire me:** [Fiverr](https://www.fiverr.com/iverrincon) · **Email:** [iversantiagorinconprada@gmail.com](mailto:iversantiagorinconprada@gmail.com)
 
 For bugs and questions, open an issue in the relevant repository.
