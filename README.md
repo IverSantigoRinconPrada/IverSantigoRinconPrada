@@ -10,6 +10,8 @@ Fixed-price packs on Payhip — instant checkout, PayPal accepted:
 | **[Excel/CSV Deterministic QA & Executive KPI Suite](https://payhip.com/b/qjfTL)** | sheet-doctor-mcp + sheets-kpi-dashboard + csv-diff-auditor | **$29 USD** |
 | **[Custom Python / Playwright / n8n Automation Setup](https://payhip.com/b/IFOkS)** | One focused task built for you: async delivery in 48 h, 100% by chat or email | **$99 USD** |
 
+**Free vs. packs:** every repository below is MIT-licensed and free on GitHub. The paid packs add a preconfigured bundle with ready-to-run examples, import-ready n8n workflows and quick-start deployment guides — you skip setup and go straight to results.
+
 Store: [payhip.com/IverSantiagoRinconPrada](https://payhip.com/IverSantiagoRinconPrada) · Questions: [iversantiagorinconprada@gmail.com](mailto:iversantiagorinconprada@gmail.com)
 
 ---
@@ -22,6 +24,12 @@ I'm a freelance automation developer based in Bogotá, Colombia (UTC-5), working
 remotely with clients worldwide.
 
 ## Open-source toolkit · v0.1.0
+
+[![CI](https://github.com/IverSantigoRinconPrada/ecommerce-sku-intel/actions/workflows/ci.yml/badge.svg)](https://github.com/IverSantigoRinconPrada/ecommerce-sku-intel/actions/workflows/ci.yml)
+[![CI](https://github.com/IverSantigoRinconPrada/sheet-doctor-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/IverSantigoRinconPrada/sheet-doctor-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/IverSantigoRinconPrada/playwright-n8n-bridge/actions/workflows/ci.yml/badge.svg)](https://github.com/IverSantigoRinconPrada/playwright-n8n-bridge/actions/workflows/ci.yml)
+
+> ✅ `sheet-doctor-mcp` is listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.IverSantigoRinconPrada%2Fsheet-doctor-mcp) (verified namespace `io.github.IverSantigoRinconPrada/sheet-doctor-mcp`, active v0.1.0), on [Glama](https://glama.ai/mcp/servers/IverSantigoRinconPrada/sheet-doctor-mcp) (TDQS **A** · 3.7/5, tools graded A/B) and on [LobeHub](https://lobehub.com/mcp/iversantigorinconprada-sheet-doctor-mcp).
 
 ### Spreadsheets, QA and reporting
 - **[sheet-doctor-mcp](https://github.com/IverSantigoRinconPrada/sheet-doctor-mcp)** — deterministic Excel/CSV cleaner, validator and consolidator with a FastMCP server, agent skill and auditable QA reports.
@@ -43,6 +51,15 @@ Every repository ships an **offline demo**, an **MIT license** and a pytest
 suite. Together they have **399 passing tests** (verified December 2026), and
 three of them include **FastMCP servers** ready for Claude, Cursor and other
 MCP clients.
+
+### Output previews
+Real demo output, straight from the generated workbooks:
+
+![sheets-kpi-dashboard — KPI by Month](assets/previews/sheets-kpi-dashboard.png)
+
+![ecommerce-sku-intel — Price Comparison](assets/previews/ecommerce-sku-intel.png)
+
+![csv-diff-auditor — Diff Summary](assets/previews/csv-diff-auditor.png)
 
 ## Need a custom version?
 
